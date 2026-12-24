@@ -84,6 +84,8 @@ Get-FileHash build\app\outputs\flutter-apk\app-release.apk -Algorithm SHA256
 * **Hanya rekomendasi:** Dirancang untuk *restock* pakaian dan bal *thrift* (`pcs` / `pcs/bln`) — tidak mencakup perhitungan keuangan/anggaran maupun barang yang mudah rusak.
 * **Anonim:** Tidak ada nama bisnis, penanda wilayah, atau data pemasok yang disertakan.
 
-## Penulis &
+## Penulis & Lisensi
 
 Dikelola oleh **Ahmad Yusron Fadil**.
+
+Dilisensikan di bawah Lisensi MIT
